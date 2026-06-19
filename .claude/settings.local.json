@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git config *)",
+      "Bash(mv expense-tracker/.gitignore expense-tracker/.DS_Store expense-tracker/app.py expense-tracker/database expense-tracker/requirements.txt expense-tracker/static expense-tracker/templates ./)",
+      "Bash(rmdir expense-tracker *)",
+      "Bash(rm -rf __MACOSX)",
+      "Bash(git rm *)",
+      "Bash(git add *)"
+    ]
+  }
+}
